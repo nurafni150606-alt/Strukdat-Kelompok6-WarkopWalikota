@@ -54,3 +54,35 @@ class AfniStack:
         if item is not None:
             self.top = item.next       # top turun satu
         return item
+        
+   # ===== MODUL 4: SHELL SORT & LAPORAN (Farha) =====
+def farha_ke_array(head):
+    data, p = [], head
+    while p is not None:
+        data.append(p)
+        p = p.next
+    return data
+
+def farha_shell_sort(data, mode):
+    gap = len(data) // 2
+    while gap > 0:
+        for i in range(gap, len(data)):
+            temp, j = data[i], i
+            while j >= gap and ((mode == "harga" and data[j - gap].harga < temp.harga) or
+                                (mode == "omzet" and data[j - gap].total > temp.total)):
+                data[j] = data[j - gap]    # geser sejauh gap
+                j -= gap
+            data[j] = temp
+        gap //= 2
+    return data
+
+def farha_tutup_kasir(riwayat, katalog):
+    teks, omzet = "LAPORAN WARKOP WALIKOTA (omzet terbesar)\n", 0
+    for s in farha_shell_sort(farha_ke_array(riwayat.head), "omzet"):
+        teks += "Struk #" + str(s.nomor) + " = Rp " + str(s.total) + "\n"
+        omzet += s.total
+    teks += "Total omzet: Rp " + str(omzet) + "\nSisa aset: Rp " + str(katalog.afni_total_aset()) + "\n"
+    print(teks)
+    with open("laporan_warkop_walikota.txt", "w") as f:
+        f.write(teks)
+
