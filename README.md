@@ -2,7 +2,7 @@
 
 # Warkop Walikota: Sistem Kasir dan Antrean Dapur (CLI)
 
-Proyek Akhir Mata Kuliah Struktur Data (Python), *Kelompok 7*.
+Proyek Akhir Mata Kuliah Struktur Data (Python), *Kelompok 6*.
 
 Aplikasi kasir dan manajemen antrean dapur berbasis terminal, dibangun dengan Python OOP (class dan Node) tanpa import, dict, set, sort(), atau sorted().
 
@@ -12,9 +12,9 @@ Aplikasi kasir dan manajemen antrean dapur berbasis terminal, dibangun dengan Py
 |---|---|---|---|
 | Nur Afni | Katalog & Undo | Modul 1 (Linked List Menu) dan Modul 3A (Stack Undo) | Afni / afni_ |
 | Rina Vermita | Dapur & Riwayat Struk | Modul 2 (Queue Dapur) dan Modul 3B (Doubly Linked List) | Rina / rina_ |
-| Farha Alhabsy | Analitik & Laporan | Modul 4 (Sorting Manual dan File I/O) | Farha / farha_ |
+| Farha Alhabsyi | Analitik & Laporan | Modul 4 (Sorting Manual dan File I/O) | Farha / farha_ |
 
-## Spesifikasi Varian Kelompok 7
+## Spesifikasi Varian Kelompok 6
 
 | Modul | Ketentuan |
 |---|---|
