@@ -68,7 +68,7 @@ def farha_shell_sort(data, mode):
     while gap > 0:
         for i in range(gap, len(data)):
             temp, j = data[i], i
-            while j >= gap and ((mode == "harga" and data[j - gap].harga < temp.harga) or
+            while j >= gap and ((mode == "harga" and data[j - gap].harga > temp.harga) or
                                 (mode == "omzet" and data[j - gap].total > temp.total)):
                 data[j] = data[j - gap]    # geser sejauh gap
                 j -= gap
