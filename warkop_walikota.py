@@ -73,6 +73,7 @@ def farha_shell_sort(data, mode):
                 data[j] = data[j - gap]    # geser sejauh gap
                 j -= gap
             data[j] = temp
+        print("Gap", gap, ":", [x.harga if mode == "harga" else x.total for x in data])
         gap //= 2
     return data
 
